@@ -1,0 +1,61 @@
+# 📦 Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# 🏗️ TypeScript & Build Output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# 🔥 Hono & Runtimes (Cloudflare Workers / Wrangler)
+.wrangler/
+.devvars
+.serverless/
+
+# 🔒 Environment Variables & Secrets
+.dev.vars
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# 📝 Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 🧪 Testing & Coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# 💻 IDEs and Editor configurations
+.vscode/*
+!.vscode/launch.json
+!.vscode/*.code-snippets
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 🍎 OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# dev
+.yarn/
+!.yarn/releases
